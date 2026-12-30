@@ -1,0 +1,11 @@
+id,message,category,priority
+1,"I reset my password and still can't log in. Demo in an hour!",login,high
+2, "I cant find the settings tab",bug,low
+3,"Home button no work",bug,medium
+4,"Cant pay money",billing,high
+5,"Lost my account as soon as I tried to sign in today",login,high
+6,"My money just dissapeared",billing,high
+7,"Screen just went blank",api_error,medium
+8,"I was charged twice and now I can't log in.",login,high
+9,"LOst my money and the screen just went blank",billing, medium
+10,"Ive been charged twice, what do I do?",billing,high
